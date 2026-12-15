@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f5ef">
+<title>Kukikita — A Little Bite of Happiness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#F8F5EF;--cream:#EDE4D7;--espresso:#49352C;--cocoa:#765541;--gold:#B99A6B;--white:#fff;--muted:#8d7d70;--line:#e8dfd4;--shadow:0 12px 35px rgba(73,53,44,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--espresso);font-family:"DM Sans",sans-serif}button,input,textarea{font:inherit}button{cursor:pointer}.serif,h1,h2,h3{font-family:"Playfair Display",serif;font-weight:600}a{color:inherit;text-decoration:none}.shell{max-width:1180px;margin:auto;padding:0 28px}.topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(73,53,44,.09);background:rgba(248,245,239,.94);position:sticky;top:0;z-index:20;backdrop-filter:blur(12px)}.brand{font-family:"Playfair Display",serif;font-size:27px;letter-spacing:2px;font-weight:700}.brand small{display:block;font:9px "DM Sans",sans-serif;letter-spacing:3px;color:var(--gold);text-align:center;margin-top:-3px}.nav{display:flex;align-items:center;gap:34px;font-size:13px;font-weight:600}.nav a{color:#76665a;transition:.2s}.nav a:hover,.nav a.active{color:var(--espresso)}.cart-nav{border:1px solid var(--line);border-radius:30px;padding:10px 15px;display:flex;gap:9px;align-items:center;background:white}.count{background:var(--espresso);color:white;border-radius:50%;min-width:20px;height:20px;display:inline-grid;place-items:center;font-size:10px}.menu-btn{display:none;background:none;border:0;color:var(--espresso);font-size:24px}.page{display:none;min-height:70vh}.page.active{display:block;animation:fade .35s ease}@keyframes fade{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:none}}.eyebrow{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);font-weight:700}.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;border:1px solid var(--espresso);border-radius:4px;padding:14px 23px;background:var(--espresso);color:white;font-size:12px;font-weight:700;letter-spacing:.5px;transition:.25s}.btn:hover{background:var(--cocoa);transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--espresso)}.btn.outline:hover{background:var(--espresso);color:white}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}.hero{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:55px;padding:70px 0 80px}.hero-copy{padding:10px 0}.hero h1{font-size:clamp(48px,6vw,76px);line-height:1.05;margin:17px 0 20px;letter-spacing:-1.7px}.hero h1 em{color:var(--cocoa);font-weight:500}.hero p{color:#817367;line-height:1.9;font-size:14px;max-width:410px;margin-bottom:28px}.hero-note{font-size:11px;color:var(--muted);margin-top:18px;letter-spacing:.3px}.hero-photo{height:490px;border-radius:48% 48% 5px 5px;overflow:hidden;position:relative;background:#d8c5ad}.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}.photo-tag{position:absolute;bottom:22px;left:22px;background:rgba(248,245,239,.93);padding:14px 18px;font:16px "Playfair Display",serif}.intro{background:var(--cream);padding:72px 0;text-align:center}.intro h2,.section-heading h2{font-size:39px;margin:10px 0 14px}.intro p{max-width:680px;margin:0 auto;color:#79695d;line-height:1.9;font-size:13px}.highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:42px}.highlight{padding:18px}.highlight .symbol{font-size:24px;color:var(--gold)}.highlight h3{font:17px "Playfair Display",serif;margin:12px 0 6px}.highlight p{font-size:11px;line-height:1.6}.section{padding:75px 0}.section-heading{text-align:center;margin-bottom:35px}.section-heading p{color:var(--muted);font-size:13px}.featured-grid,.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product-card{background:white;border-radius:8px;overflow:hidden;box-shadow:0 5px 22px rgba(73,53,44,.045);transition:.25s;border:1px solid rgba(73,53,44,.04)}.product-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.product-image{height:205px;overflow:hidden;background:var(--cream)}.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.product-card:hover .product-image img{transform:scale(1.05)}.product-info{padding:17px}.product-info h3{font-size:18px;margin:0 0 7px}.product-info p{font-size:11px;line-height:1.6;color:var(--muted);min-height:35px;margin:0 0 10px}.meta{display:flex;justify-content:space-between;align-items:center;font-size:10px;color:#968578;margin-bottom:12px}.price{font-weight:700;color:var(--espresso);font-size:14px}.card-actions{display:flex;gap:8px;align-items:center}.qty{display:flex;align-items:center;border:1px solid var(--line);height:37px;border-radius:4px}.qty button{width:30px;height:35px;border:0;background:transparent;color:var(--espresso);font-size:17px}.qty span{min-width:18px;text-align:center;font-size:12px}.add-btn{flex:1;height:37px;border:0;border-radius:4px;background:var(--espresso);color:white;font-size:10px;font-weight:700;letter-spacing:.4px}.add-btn:hover{background:var(--cocoa)}.cta-band{background:var(--espresso);color:white;text-align:center;padding:57px 20px}.cta-band h2{font-size:34px;margin:0 0 10px}.cta-band p{color:#d5c6b8;font-size:12px;margin-bottom:23px}.cta-band .btn{background:var(--cream);border-color:var(--cream);color:var(--espresso)}footer{padding:38px 0 24px;border-top:1px solid var(--line)}.footer-row{display:flex;justify-content:space-between;gap:25px;align-items:flex-start}.footer-copy{font-size:11px;color:var(--muted);line-height:1.7;max-width:300px;margin-top:10px}.footer-links{font-size:12px;color:var(--cocoa);line-height:2}.copyright{border-top:1px solid var(--line);margin-top:27px;padding-top:17px;font-size:10px;color:#a19286;display:flex;justify-content:space-between}.shop-head{text-align:center;padding:58px 0 35px}.shop-head h1,.checkout-head h1{font-size:43px;margin:9px 0}.shop-head p,.checkout-head p{font-size:13px;color:var(--muted)}.shop-layout{display:grid;grid-template-columns:1fr 310px;gap:28px;padding-bottom:75px}.product-grid{grid-template-columns:repeat(3,1fr);gap:18px}.product-grid .product-image{height:180px}.cart-panel{background:white;border:1px solid var(--line);border-radius:8px;padding:22px;height:max-content;position:sticky;top:100px}.cart-panel h2{font-size:23px;margin:0 0 5px}.cart-sub{font-size:11px;color:var(--muted);margin-bottom:20px}.cart-lines{display:grid;gap:15px;max-height:340px;overflow:auto}.cart-line{display:grid;grid-template-columns:1fr auto;gap:5px;border-bottom:1px solid #f0ebe5;padding-bottom:13px}.cart-line strong{font-size:12px}.cart-line small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.line-right{text-align:right;font-size:11px;font-weight:700}.remove{background:none;border:0;color:#a58c78;font-size:10px;text-decoration:underline;padding:5px 0}.cart-total{border-top:1px solid var(--line);margin-top:17px;padding-top:15px}.total-row{display:flex;justify-content:space-between;font-size:12px;margin:9px 0;color:#77685d}.total-row.grand{font-size:16px;font-weight:700;color:var(--espresso);margin-top:15px}.cart-panel .btn{width:100%;margin-top:13px}.empty{font-size:12px;color:#9a8b7f;text-align:center;padding:25px 0;line-height:1.7}.checkout-head{text-align:center;padding:48px 0 30px}.checkout-wrap{max-width:920px;margin:auto;padding:0 28px 80px}.checkout-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:white;border:1px solid var(--line);border-radius:8px;padding:25px}.panel h2{font-size:21px;margin:0 0 20px}.form-field{display:grid;gap:7px;margin-bottom:15px}.form-field label{font-size:11px;font-weight:700;color:#6e5b4e}.form-field input,.form-field textarea{width:100%;border:1px solid var(--line);border-radius:4px;background:#fffdfa;padding:12px;color:var(--espresso);font-size:12px;outline:none}.form-field input:focus,.form-field textarea:focus{border-color:var(--gold)}.form-field textarea{resize:vertical;min-height:75px}.payment-options{display:grid;gap:10px}.payment-option{display:flex;gap:10px;align-items:center;border:1px solid var(--line);padding:12px;border-radius:5px;font-size:12px;cursor:pointer}.payment-option:has(input:checked){border-color:var(--gold);background:#fbf8f2}.payment-option input{accent-color:var(--espresso)}.order-list{display:grid;gap:12px}.order-row{display:flex;justify-content:space-between;gap:15px;font-size:11px;color:#79695d}.order-row strong{color:var(--espresso)}.order-summary-total{border-top:1px solid var(--line);padding-top:15px;margin-top:16px}.order-summary-total .total-row{font-size:13px}.order-summary-total .grand{font-size:17px}.notice{background:#f8f4ed;border-left:3px solid var(--gold);padding:12px;font-size:10px;color:#77685d;line-height:1.6;margin-top:15px}.confirm-area{margin-top:22px}.confirm-area .btn{width:100%}.success{max-width:650px;margin:25px auto 80px;background:white;border:1px solid var(--line);border-radius:10px;padding:42px;text-align:center;box-shadow:var(--shadow)}.success-mark{width:55px;height:55px;border-radius:50%;display:grid;place-items:center;background:#e8efe5;color:#54734d;font-size:26px;margin:0 auto 18px}.success h2{font-size:32px;margin:0 0 8px}.success p{font-size:12px;color:var(--muted);line-height:1.7}.order-number{font-weight:700;letter-spacing:1.5px;color:var(--cocoa);background:var(--ivory);padding:12px;margin:20px 0}.success-detail{text-align:left;background:#fbf9f5;padding:18px;border-radius:5px;font-size:11px;line-height:1.9;margin:20px 0}.success .btn{width:100%;margin-top:8px}.success .btn.outline{margin-top:10px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:var(--espresso);color:white;padding:12px 18px;border-radius:5px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:50;box-shadow:var(--shadow)}.toast.show{opacity:1;transform:translate(-50%,0)}.mobile-cart{display:none}
+@media(max-width:900px){.hero{gap:30px}.hero-photo{height:420px}.featured-grid{grid-template-columns:repeat(2,1fr)}.shop-layout{grid-template-columns:1fr}.cart-panel{position:static}.product-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.shell{pading:0 18px}.topbar{height:66px}.brand{font-size:23px}.nav{display:none;position:absolute;top:65px;left:0;right:0;background:var(--ivory);padding:20px;box-shadow:var(--shadow);flex-direction:column;gap:18px}.nav.open{display:flex}.menu-btn{display:block}.cart-nav{padding:8px 10px;font-size:11px}.hero{grid-template-columns:1fr;padding:48px 0 55px;gap:28px}.hero h1{font-size:53px}.hero p{font-size:13px}.hero-photo{height:340px;grid-row:1}.intro{padding:55px 0}.intro h2,.section-heading h2{font-size:32px}.highlights{grid-template-columns:1fr;gap:8px;margin-top:25px}.highlight{padding:10px}.section{padding:55px 0}.featured-grid{gap:12px}.product-image{height:150px}.product-info{padding:12px}.product-info h3{font-size:15px}.product-info p{font-size:10px;min-height:48px}.card-actions{gap:5px}.qty button{width:25px}.add-btn{font-size:9px}.shop-head{padding:42px 0 25px}.shop-head h1,.checkout-head h1{font-size:35px}.shop-layout{padding-bottom:50px}.product-grid{gap:12px}.product-grid .product-image{height:140px}.cart-panel{padding:18px}.checkout-head{padding:40px 0 25px}.checkout-wrap{padding:0 18px 55px}.checkout-grid{grid-template-columns:1fr}.panel{padding:20px}.footer-row{flex-direction:column}.copyright{gap:12px;flex-direction:column}.cta-band h2{font-size:29px}.success{margin:20px 18px 55px;padding:28px 20px}.mobile-cart{display:block;position:fixed;bottom:12px;left:12px;right:12px;z-index:15;background:var(--espresso);color:white;padding:13px 17px;border-radius:6px;box-shadow:var(--shadow);font-size:12px;display:flex;justify-content:space-between;align-items:center}.mobile-cart[hidden]{display:none}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="shell" style="display:flex;align-items:center;justify-content:space-between;width:100%">
+    <a class="brand" href="#" onclick="go('home');return false">KUKIKITA<small>A LITTLE BITE OF HAPPINESS</small></a>
+    <nav class="nav" id="nav"><a href="#" data-page="home" onclick="go('home');return false">Home</a><a href="#" data-page="shop" onclick="go('shop');return false">Our Cookies</a><a href="#" data-page="checkout" onclick="go('checkout');return false">Checkout</a></nav>
+    <div style="display:flex;align-items:center;gap:12px"><button class="cart-nav" onclick="go('shop')" aria-label="Open cart">♧ <span>Cart</span> <b class="count" id="cartCount">0</b></button><button class="menu-btn" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="Open navigation">☰</button></div>
+  </div>
+</header>
+
+<main>
+<section id="home" class="page active">
+  <div class="shell hero">
+    <div class="hero-copy"><div class="eyebrow">A LITTLE JOY, EVERY DAY</div><h1>A Little Bite<br>of <em>Happiness.</em></h1><p>Freshly baked, thoughtfully made, and always worth sharing. Temukan cookies favoritmu untuk menemani setiap cerita kecil.</p><button class="btn" onclick="go('shop')">EXPLORE OUR COOKIES <span>→</span></button><div class="hero-note">♡ Made with love, baked for you.</div></div>
+    <div class="hero-photo"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1100&q=85" alt="Freshly baked chocolate chip cookies"><div class="photo-tag">Little treats. Lovely moments.</div></div>
+  </div>
+  <section class="intro"><div class="shell"><div class="eyebrow">THE KUKIKITA STORY</div><h2>More Than Just Cookies.</h2><p>Kukikita hadir untuk menemani setiap momen sederhana melalui cookies dengan rasa istimewa. Dibuat dengan perhatian pada rasa, kualitas, dan kebahagiaan dalam setiap gigitan.</p><div class="highlights"><div class="highlight"><div class="symbol">✧</div><h3>Carefully Selected Ingredients</h3><p>Bahan pilihan untuk rasa yang selalu berkesan.</p></div><div class="highlight"><div class="symbol">♡</div><h3>Freshly Baked Goodness</h3><p>Dipanggang dengan penuh perhatian di setiap batch.</p></div><div class="highlight"><div class="symbol">☼</div><h3>Affordable Little Luxury</h3><p>Kualitas istimewa yang tetap ramah di kantong.</p></div></div></div></section>
+  <section class="section"><div class="shell"><div class="section-heading"><div class="eyebrow">A FEW CUSTOMER FAVORITES</div><h2>Made to Make You Smile.</h2><p>Small batch of happiness, just for you.</p></div><div class="featured-grid" id="featured"></div></div></section>
+  <section class="cta-band"><h2>Find Your Favorite Cookie.</h2><p>Your next little happiness is just one click away.</p><button class="btn" onclick="go('shop')">SHOP NOW →</button></section>
+</section>
+
+<section id="shop" class="page">
+  <div class="shell"><div class="shop-head"><div class="eyebrow">BAKED WITH LOVE</div><h1>Our Cookies Collection</h1><p>Find the flavor that feels like you.</p></div>
+  <div class="shop-layout"><div class="product-grid" id="products"></div><aside class="cart-panel"><h2>Your Cart <span style="font:12px 'DM Sans';color:var(--gold)" id="panelCount">(0)</span></h2><div class="cart-sub">A little happiness, collected here.</div><div id="cartLines" class="cart-lines"></div><div class="cart-total"><div class="total-row"><span>Total packages</span><strong id="cartPackages">0</strong></div><div class="total-row"><span>Subtotal</span><strong id="cartSubtotal">Rp0</strong></div><div class="total-row grand"><span>Total</span><strong id="cartTotal">Rp0</strong></div></div><button class="btn" onclick="go('checkout')" id="checkoutBtn">PROCEED TO CHECKOUT →</button><button class="btn outline" onclick="go('home')">CONTINUE SHOPPING</button></aside></div></div>
+</section>
+
+<section id="checkout" class="page">
+  <div class="checkout-head"><div class="eyebrow">ONE STEP CLOSER</div><h1>Almost Yours!</h1><p>Just a few more details before your cookies arrive.</p></div>
+  <div id="checkoutContent" class="checkout-wrap">
+    <div class="checkout-grid">
+      <section class="panel"><h2>01. Your Details</h2>
+        <form id="customerForm" onsubmit="return false">
+          <div class="form-field"><label for="fullName">Full Name *</label><input id="fullName" name="fullName" autocomplete="name" placeholder="Nama lengkap" required></div>
+          <div class="form-field"><label for="phone">WhatsApp Number *</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="08xxxxxxxxxx" required></div>
+          <div class="form-field"><label for="address">Delivery Address *</label><textarea id="address" name="address" autocomplete="street-address" placeholder="Nama jalan, nomor rumah, kecamatan, kota" required></textarea></div>
+          <div class="form-field"><label for="notes">Additional Notes (optional)</label><textarea id="notes" name="notes" placeholder="Patokan rumah atau catatan lainnya"></textarea></div>
+        </form>
+        <h2 style="margin-top:25px">02. Payment Method</h2>
+        <div class="payment-options">
+          <label class="payment-option"><input type="radio" name="payment" value="Bank Transfer" checked> <span><b>Bank Transfer</b><br><small style="color:#97877b">Instruksi transfer akan diberikan penjual.</small></span></label>
+          <label class="payment-option"><input type="radio" name="payment" value="E-Wallet (DANA / GoPay / OVO)"> <span><b>E-Wallet</b><br><small style="color:#97877b">DANA / GoPay / OVO</small></span></label>
+          <label class="payment-option"><input type="radio" name="payment" value="Cash on Delivery"> <span><b>Cash on Delivery</b><br><small style="color:#97877b">Konfirmasi ketersediaan dengan penjual.</small></span></label>
+        </div>
+      </section>
+      <section class="panel"><h2>03. Order Summary</h2><div id="checkoutLines" class="order-list"></div><div class="order-summary-total"><div class="total-row"><span>Subtotal</span><strong id="checkoutSubtotal">Rp0</strong></div><div class="total-row"><span>Delivery fee</span><strong id="deliveryFee">To be confirmed</strong></div><div class="total-row grand"><span>Final total*</span><strong id="checkoutTotal">Rp0</strong></div></div><div class="notice">* Ongkir belum termasuk dan akan dikonfirmasi oleh admin Kukikita melalui WhatsApp. Pembayaran tidak diproses otomatis. Instruksi pembayaran dan verifikasi dilakukan langsung oleh pihak Kukikita.</div><div class="confirm-area"><button class="btn" onclick="confirmOrder()">CONFIRM MY ORDER →</button></div></section>
+    </div>
+  </div>
+  <div id="successContent" hidden></div>
+</section>
+</main>
+
+<div id="mobileCart" class="mobile-cart" hidden onclick="go('shop')"><span><b id="mobileCount">0</b> packages in cart</span><b id="mobileTotal">Rp0 →</b></div>
+<footer><div class="shell"><div class="footer-row"><div><a class="brand" href="#" onclick="go('home');return false">KUKIKITA<small>A LITTLE BITE OF HAPPINESS</small></a><div class="footer-copy">Little cookies, lovely moments. Made with love and baked to bring a little happiness to your day.</div></div><div class="footer-links"><b>Explore</b><br><a href="#" onclick="go('home');return false">Home</a><br><a href="#" onclick="go('shop');return false">Our Cookies</a><br><a href="https://www.instagram.com/xevengersss/" target="_blank" rel="noopener">Instagram ↗</a></div><div class="footer-links"><b>Need a hand?</b><br>Questions about your order?<br>Reach us through WhatsApp after checkout.</div></div><div class="copyright"><span>© 2026 Kukikita. Made with a little happiness.</span><span>A little bite, a lot of joy.</span></div></div></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+const PRODUCTS = [
+ {id:"classic",name:"Classic Chocolate Chip",desc:"Choco chips dengan tekstur renyah dan chewy.",pack:"3 pcs",price:15000,img:"https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=80"},
+ {id:"double",name:"Double Chocolate",desc:"Cokelat pekat dengan chocolate chunks.",pack:"3 pcs",price:18000,img:"https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80"},
+ {id:"matcha",name:"Matcha White Chocolate",desc:"Matcha dengan perpaduan white chocolate.",pack:"3 pcs",price:20000,img:"https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=80"},
+ {id:"redvelvet",name:"Red Velvet",desc:"Red velvet dengan white chocolate chips.",pack:"3 pcs",price:18000,img:"https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=80"},
+ {id:"peanut",name:"Peanut Butter",desc:"Rasa kacang gurih dan aroma butter.",pack:"4 pcs",price:20000,img:"https://images.unsplash.com/photo-1590080877777-bc6c7c2f4c5e?auto=format&fit=crop&w=700&q=80"},
+ {id:"oatmeal",name:"Oatmeal Raisin",desc:"Oat dan kismis dengan manis ringan.",pack:"4 pcs",price:20000,img:"https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=80"},
+ {id:"almond",name:"Almond Cookies",desc:"Cookies butter dengan taburan almond.",pack:"3 pcs",price:21000,img:"https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=80"},
+ {id:"biscoff",name:"Biscoff Caramel",desc:"Karamel dengan topping biskuit Biscoff.",pack:"3 pcs",price:24000,img:"https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=80"},
+ {id:"nastar",name:"Nastar Cookies",desc:"Cookies lembut dengan isian selai nanas.",pack:"5 pcs",price:17500,img:"https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=80"},
+ {id:"cheesy",name:"Cheesy Butter",desc:"Cookies gurih dengan rasa keju dan butter.",pack:"4 pcs",price:22000,img:"https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=80"}
+];
+const BUSINESS_WHATSAPP = "6281297158631"; // GANTI dengan nomor WhatsApp bisnis Kukikita (format internasional, tanpa +).
+const CART_KEY = "kukikita_cart_v1";
+let cart = loadCart();
+let quantities = Object.fromEntries(PRODUCTS.map(p=>[p.id,1]));
+function loadCart(){try{return JSON.parse(localStorage.getItem(CART_KEY))||{}}catch(e){return {}}}
+function saveCart(){localStorage.setItem(CART_KEY,JSON.stringify(cart));renderCart()}
+function money(n){return new Intl.NumberFormat("id-ID",{style:"currency",currency:"IDR",maximumFractionDigits:0}).format(n).replace(/\u00a0/g," ")}
+function itemCount(){return Object.values(cart).reduce((a,b)=>a+b,0)}
+function subtotal(){return PRODUCTS.reduce((sum,p)=>sum+p.price*(cart[p.id]||0),0)}
+function toast(msg){const el=document.getElementById("toast");el.textContent=msg;el.classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove("show"),2300)}
+function go(page){
+ if(page==="checkout" && itemCount()===0){toast("Your cart is still empty. Choose your cookies first.");page="shop"}
+ document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===page));
+ document.querySelectorAll(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.page===page));
+ document.getElementById("nav").classList.remove("open");
+ if(page==="checkout")renderCheckout();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function productCard(p,featured=false){
+ return `<article class="product-card"><div class="product-image"><img src="${p.img}" alt="${p.name}" loading="lazy"></div><div class="product-info"><h3>${p.name}</h3><p>${p.desc}</p><div class="meta"><span>PACKAGE · ${p.pack}</span><span class="price">${money(p.price)}</span></div>${featured?`<button class="add-btn" style="width:100%;height:39px" onclick="addToCart('${p.id}',1)">ADD TO CART +</button>`:`<div class="card-actions"><div class="qty"><button aria-label="Decrease quantity" onclick="changeQty('${p.id}',-1)">−</button><span id="qty-${p.id}">${quantities[p.id]}</span><button aria-label="Increase quantity" onclick="changeQty('${p.id}',1)">+</button></div><button class="add-btn" onclick="addToCart('${p.id}',quantities['${p.id}'])">ADD TO CART</button></div>`}</div></article>`;
+}
+function renderProducts(){document.getElementById("products").innerHTML=PRODUCTS.map(p=>productCard(p)).join("");document.getElementById("featured").innerHTML=[PRODUCTS[0],PRODUCTS[2],PRODUCTS[7],PRODUCTS[8]].map(p=>productCard(p,true)).join("")}
+function changeQty(id,delta){quantities[id]=Math.max(1,Math.min(99,quantities[id]+delta));document.getElementById("qty-"+id).textContent=quantities[id]}
+function addToCart(id,n){cart[id]=Math.min(99,(cart[id]||0)+n);saveCart();toast(`${PRODUCTS.find(p=>p.id===id).name} added to your cart.`)}
+function removeFromCart(id){delete cart[id];saveCart()}
+function updateCartQty(id,delta){cart[id]=Math.max(0,(cart[id]||0)+delta);if(!cart[id])delete cart[id];saveCart()}
+function renderCart(){
+ const count=itemCount(),sum=subtotal();
+ document.getElementById("cartCount").textContent=count;
+ document.getElementById("panelCount").textContent=`(${count})`;
+ document.getElementById("cartPackages").textContent=count;
+ document.getElementById("cartSubtotal").textContent=money(sum);
+ document.getElementById("cartTotal").textContent=money(sum);
+ document.getElementById("checkoutBtn").disabled=count===0;
+ document.getElementById("cartLines").innerHTML=count?PRODUCTS.filter(p=>cart[p.id]).map(p=>`<div class="cart-line"><div><strong>${p.name}</strong><small>${money(p.price)} · ${p.pack}</small><div style="display:flex;align-items:center;gap:8px;margin-top:6px"><button class="remove" onclick="updateCartQty('${p.id}',-1)">−</button><span style="font-size:11px">${cart[p.id]} pack</span><button class="remove" onclick="updateCartQty('${p.id}',1)">+</button></div></div><div class="line-right">${money(p.price*cart[p.id])}<br><button class="remove" onclick="removeFromCart('${p.id}')">Remove</button></div></div>`).join(""):`<div class="empty">Your cart is waiting for<br>a little happiness. ♡</div>`;
+ const mobile=document.getElementById("mobileCart");mobile.hidden=count===0;document.getElementById("mobileCount").textContent=count;document.getElementById("mobileTotal").textContent=money(sum)+" →";
+ if(document.getElementById("checkout").classList.contains("active"))renderCheckout();
+}
+function renderCheckout(){
+ const lines=document.getElementById("checkoutLines"),count=itemCount(),sum=subtotal();
+ if(!count){lines.innerHTML='<p class="empty">Your cart is empty. Go explore our cookies first.</p>';document.getElementById("checkoutSubtotal").textContent=money(0);document.getElementById("checkoutTotal").textContent=money(0);return}
+ lines.innerHTML=PRODUCTS.filter(p=>cart[p.id]).map(p=>`<div class="order-row"><span>${p.name}<br><small>${p.pack} · ${cart[p.id]} package${cart[p.id]>1?"s":""}</small></span><strong>${money(p.price*cart[p.id])}</strong></div>`).join("");
+ document.getElementById("checkoutSubtotal").textContent=money(sum);document.getElementById("checkoutTotal").textContent=money(sum);
+}
+function confirmOrder(){
+ if(!itemCount()){toast("Your cart is empty.");go("shop");return}
+ const form=document.getElementById("customerForm");
+ if(!form.reportValidity())return;
+ const name=document.getElementById("fullName").value.trim(),phone=document.getElementById("phone").value.trim(),address=document.getElementById("address").value.trim(),notes=document.getElementById("notes").value.trim();
+ if(!name||!phone||!address){toast("Please complete all required details.");return}
+ const payment=document.querySelector('input[name="payment"]:checked').value;
+ const orderNo="KK-"+Date.now().toString().slice(-8);
+ const items=PRODUCTS.filter(p=>cart[p.id]).map(p=>({name:p.name,pack:p.pack,qty:cart[p.id],price:p.price,line:p.price*cart[p.id]}));
+ const total=subtotal();
+ const summary=items.map(i=>`• ${i.name} (${i.pack}) x ${i.qty} = ${money(i.line)}`).join("\n");
+ const message=`Halo Kukikita! Saya ingin konfirmasi pesanan.\n\nOrder: ${orderNo}\nNama: ${name}\nWhatsApp: ${phone}\nAlamat: ${address}\nCatatan: ${notes||"-"}\n\nPesanan:\n${summary}\n\nSubtotal: ${money(total)}\nOngkir: mohon konfirmasi\nTotal sementara: ${money(total)}\nMetode pembayaran: ${payment}\n\nMohon info instruksi pembayaran dan konfirmasi pesanan. Terima kasih!`;
+ const waUrl=`https://wa.me/${BUSINESS_WHATSAPP}?text=${encodeURIComponent(message)}`;
+ document.getElementById("checkoutContent").hidden=true;
+ const success=document.getElementById("successContent");success.hidden=false;
+ success.innerHTML=`<div class="success"><div class="success-mark">✓</div><div class="eyebrow">ORDER RECEIVED</div><h2>Thank You, ${escapeHtml(name.split(" ")[0])}!</h2><p>Your little happiness is one step closer. Pesananmu sudah disiapkan untuk dikonfirmasi oleh tim Kukikita.</p><div class="order-number">${orderNo}</div><div class="success-detail"><b>Order summary</b><br>${items.map(i=>`${escapeHtml(i.name)} · ${i.qty} package — ${money(i.line)}`).join("<br>")}<hr style="border:0;border-top:1px solid #e7ded3"><b>Subtotal: ${money(total)}</b><br>Delivery fee: To be confirmed<br>Payment: ${escapeHtml(payment)}<br>WhatsApp: ${escapeHtml(phone)}</div><p>Belum ada pembayaran yang diproses. Ongkir, instruksi pembayaran, dan verifikasi akan dikonfirmasi langsung oleh pihak Kukikita melalui WhatsApp.</p><a class="btn" href="${waUrl}" target="_blank" rel="noopener">SEND ORDER VIA WHATSAPP ↗</a><button class="btn outline" onclick="startNewOrder()">BACK TO HOME</button></div>`;
+ cart={};saveCart();window.scrollTo({top:0,behavior:"smooth"});
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function startNewOrder(){document.getElementById("successContent").hidden=true;document.getElementById("checkoutContent").hidden=false;document.getElementById("customerForm").reset();go("home")}
+renderProducts();renderCart();
+</script>
+</body>
+</html>
